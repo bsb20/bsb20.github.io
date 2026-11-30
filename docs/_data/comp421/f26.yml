@@ -220,7 +220,7 @@ schedule:
     topic: "Recovery  [(PDF)](./lectures/L21_recovery.pdf)  [(PPT)](./lectures/L21_recovery.pptx)"
     chapters: "Ch. 19"
   - n: 22
-    topic: "Distributed Databases I"
+    topic: "Distributed Databases I  [(PDF)](./lectures/L22-distributed-i.pdf)  [(PPT)](./lectures/L22-distributed-i.pptx)"
     chapters: ""
   - n: 23
     topic:  "Distributed Databases II"
