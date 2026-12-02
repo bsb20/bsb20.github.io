@@ -134,7 +134,7 @@ timeline:
   - { date: 2026-11-25, topic: "THANKSGIVING, NO CLASS" }
   - 2026-11-30
   - 2026-12-02
-  - { date: 2026-12-04, topic: " [(Final&nbsp;Exam&nbsp;Practice)](./practice_final.pdf)" }  # "Final Exam (time)" prepended from exams.final
+  - { date: 2026-12-04, topic: " [(Final&nbsp;Exam&nbsp;Practice)](./practice_final.pdf) [(Final&nbsp;Exam&nbsp;Practice&nbsp;Solutions)](./practice_final_soln.pdf)" }  # "Final Exam (time)" prepended from exams.final
 
 schedule:
   - n: 0
